@@ -1,5 +1,1 @@
-privet
-poka
-koshka
-sobaka
-mashina
+1
